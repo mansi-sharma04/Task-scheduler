@@ -1,0 +1,69 @@
+{
+  "active": [
+    {
+      "id": 1762145150.651546,
+      "task": "submit the project report before today evening ",
+      "estimatedTime": 45,
+      "priority": "high",
+      "aiPriority": 5,
+      "aiSuggestions": "Break task into smaller steps, set a timer, and eliminate distractions.",
+      "addedAt": "2025-11-03 10:15 AM",
+      "status": "pending"
+    },
+    {
+      "id": 1762145236.271949,
+      "task": "clean the study desk and arrange the books properly",
+      "estimatedTime": 25,
+      "priority": "medium",
+      "aiPriority": 3,
+      "aiSuggestions": "Download PDF\nPlease fill out the following 3 questions:\n1. what does it mean to find a book you like. 2",
+      "addedAt": "2025-11-03 10:17 AM",
+      "status": "pending"
+    },
+    {
+      "id": 1762233816.43629,
+      "task": "urgent meeting",
+      "estimatedTime": 30,
+      "priority": "low",
+      "aiPriority": 4,
+      "aiSuggestions": "Break task into smaller steps, set a timer, and eliminate distractions.",
+      "addedAt": "2025-11-04 10:53 AM",
+      "status": "pending"
+    }
+  ],
+  "history": [
+    {
+      "id": 1762142404.689205,
+      "task": "meeting transcripts",
+      "estimatedTime": 25,
+      "priority": "high",
+      "aiPriority": 4,
+      "aiSuggestions": "Break task into smaller steps, set a timer, and eliminate distractions.",
+      "addedAt": "2025-11-03 09:30 AM",
+      "status": "completed",
+      "completedAt": "2025-11-03 10:24 AM"
+    },
+    {
+      "id": 1762083655.481682,
+      "task": "do aies miniproject ",
+      "estimatedTime": 60,
+      "priority": "high",
+      "aiPriority": 3,
+      "aiSuggestions": "1. Configure your new configuration. 2",
+      "addedAt": "2025-11-02 05:10 PM",
+      "status": "completed",
+      "completedAt": "2025-11-03 09:32 AM"
+    },
+    {
+      "id": 1762142210.101655,
+      "task": "prepare ppts",
+      "estimatedTime": 30,
+      "priority": "medium",
+      "aiPriority": 3,
+      "aiSuggestions": "1) Download a copy of the PPTS from github. com/ppts/ppts/ppts\n2) Download a copy of the PPTS from github. com/ppts/ppts/ppts/ppts/ppts\n3) Download a copy of the PPTS from github",
+      "addedAt": "2025-11-03 09:26 AM",
+      "status": "completed",
+      "completedAt": "2025-11-03 09:31 AM"
+    }
+  ]
+}
